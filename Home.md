@@ -2,6 +2,7 @@ Welcome to the My-Hotel-Reservations wiki!
 
 **OBJETO:**
 A partir de un pool de hoteles, seleccionar un hotel, una o varias habitaciones y la fecha de reserva, para una o muchas personas, validar la disponibilidad de la habitación, el usuario puede observar los precios que tiene cada habitación. 
+
 **REQUISITOS:**
 
 | No. | Descripción |
