@@ -1,8 +1,8 @@
 Welcome to the My-Hotel-Reservations wiki!
 
-### OBJETO:
+**OBJETO:**
 A partir de un pool de hoteles, seleccionar un hotel, una o varias habitaciones y la fecha de reserva, para una o muchas personas, validar la disponibilidad de la habitación, el usuario puede observar los precios que tiene cada habitación. 
-### REQUISITOS: 
+**REQUISITOS:**
 
 | No. | Descripción |
 |------|-----|
@@ -14,6 +14,6 @@ A partir de un pool de hoteles, seleccionar un hotel, una o varias habitaciones 
 | 6 |Poder visualizar las fechas disponibles para poder realizar las reservas.|
 | 7 |Persistir los datos en BD o en archivo binario.|
 
+**CLIENTE:** Andres Felipe Herreño Cárdenas
 
-CLIENTE: Andres Felipe Herreño Cárdenas
-INGENIERO: Cristian Daniel Escobar Leal
+**INGENIERO:** Cristian Daniel Escobar Leal
