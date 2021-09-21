@@ -15,6 +15,8 @@ A partir de un pool de hoteles, seleccionar un hotel, una o varias habitaciones 
 | 6 |Poder visualizar las fechas disponibles para poder realizar las reservas.|
 | 7 |Persistir los datos en BD o en archivo binario.|
 
+**Reserva:** Solicitar una habitación en un hotel, por determinados días.
+
 **CLIENTE:** Andres Felipe Herreño Cárdenas
 
 **INGENIERO:** Cristian Daniel Escobar Leal
