@@ -1,4 +1,4 @@
-Requerimientos oficiales: 
+[requerimientos oficiales.pdf](https://github.com/mono1110/My-Hotel-Reservations/files/7247772/requerimientos.1.pdf)
 
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
