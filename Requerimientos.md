@@ -1,3 +1,5 @@
+Requerimientos oficiales: 
+
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
 | RQ01 | El usuario administrador, puede crear, visualizar, editar y eliminar, los hoteles, con el nombre del hotel, dirección, teléfono, número de habitaciones | Andrés Herreño | Cristian Escobar |
