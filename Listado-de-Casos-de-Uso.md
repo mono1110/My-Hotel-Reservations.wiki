@@ -1,6 +1,6 @@
 **Listado general de casos de uso.**
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| **Código**  | **Nombre corto** |**Prioridad**|
+| ------------- | ------------- | ------------- |
+| CU01  | Almacenar un destino de viaje.  |Alta  |
+| Content Cell  | Content Cell  |Content Cell  |
