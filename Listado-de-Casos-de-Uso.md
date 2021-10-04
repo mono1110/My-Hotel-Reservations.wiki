@@ -3,5 +3,6 @@
 | **Código**  | **Nombre corto** |**Prioridad**|
 | ------------- | ------------- | ------------- |
 | [CU01](CU01Almacenardestinoviaje) | Almacenar un destino de viaje.  |Alta  |
+| [CU01](CU01Crear-Hotel) | Crear Hotel.  |Alta  |
 | Content Cell  | Content Cell  |Content Cell  |
 
