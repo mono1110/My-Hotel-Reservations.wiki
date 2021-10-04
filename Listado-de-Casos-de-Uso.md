@@ -7,4 +7,5 @@
 | CU03 | Editar Hotel.  |Baja  |
 | CU04 | Eliminar Hotel.  |Baja  |
 | [CU05](CU05Crear-Habitación) | Crear Habitación.  |Alta  |
-
+| CU06 | Editar Habitación.  |Baja  |
+| CU07 | Eliminar Habitación.  |Baja  |
