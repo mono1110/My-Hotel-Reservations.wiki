@@ -5,7 +5,7 @@
 | -----| ---- |
 | Autor | Cristian - 02/10/2021 |
 | Nombre | Crear Hotel |
-| Descripción | Un usuario administrador autenticado, podrá crear un hotel, con el nombre del hotel, dirección, teléfono y número de habitaciones  |
+| Descripción | Un usuario administrador autenticado, podrá crear un hotel, con el nombre del hotel, dirección, teléfono y número de habitaciones. Al guardar se debe mostrar un mensaje "Creación Exitosa."|
 | Datos entrada| nombre hotel, dirección, teléfono, número de habitaciones |
 | Datos salida| Mensaje en pantalla que muestre "Creación Exitosa."  |
 | Actor | Usuario Administrador|
