@@ -3,14 +3,15 @@
 
 | Campo| Información|
 | -----| ---- |
-| Autor | Vinni - 28/09/2021 |
-| Nombre | Autenticar docente |
-| Descripción | Se debe autenticar un docente con un correo electrónico y una clave de mínimo 8 caracteres. Si se autentica lo redirige a la pantalla de opciones de docente, si no lo deja en la pantalla de autenticación y presenta mensaje en pantalla "Verifique correo y clave, intente de nuevo"  |
-| Datos entrada| correo del docente, clave |
-| Datos salida| N/A |
-| Actor | docente|
-| Requerimiento  base  | RQ02|
-| Precondiciones  | N/A|
+| Autor | Cristian - 02/10/2021 |
+| Nombre | Crear Hotel |
+| Descripción | Un usuario administrador autenticado, podrá crear un hotel, con el nombre del hotel, 
+dirección, teléfono y número de habitaciones  |
+| Datos entrada| nombre hotel, dirección, teléfono, número de habitaciones |
+| Datos salida| Mensaje en pantalla que muestre "Creación Exitosa."  |
+| Actor | Usuario Administrador|
+| Requerimiento  base  | RQ01|
+| Precondiciones  | N/A |
 | Postcondiciones | N/A |
 | Mockup| Se llega haciendo click en el botón registrar viaje. ![Demo (1)](https://user-images.githubusercontent.com/54365595/115477272-32770b80-a209-11eb-8186-ea46ac5a2655.png)|
 
