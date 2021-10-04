@@ -5,13 +5,13 @@
 | -----| ---- |
 | Autor | Cristian - 02/10/2021 |
 | Nombre | Crear Hotel |
-| Descripción | Un usuario administrador autenticado, podrá crear un hotel, con el nombre del hotel, dirección, teléfono y número de habitaciones. Al guardar se debe mostrar un mensaje "Creación Exitosa."|
+| Descripción | Un usuario administrador autenticado, podrá crear un hotel, con el nombre del hotel, dirección, teléfono y número de habitaciones. Al guardar se debe mostrar en pantalla el siguiente mensaje: "Creación Exitosa."|
 | Datos entrada| nombre hotel, dirección, teléfono, número de habitaciones |
-| Datos salida| Mensaje en pantalla que muestre "Creación Exitosa."  |
+| Datos salida| N/A  |
 | Actor | Usuario Administrador|
 | Requerimiento  base  | RQ01|
 | Precondiciones  | Usuario Administrador Autenticado |
-| Postcondiciones | N/A |
+| Postcondiciones | Regresar a la pantalla que lo invocó |
 | Mockup| Se llega haciendo click en el botón registrar Hotel. ![crearHotel](https://user-images.githubusercontent.com/69616196/135907978-6b840e61-e47f-4414-a44a-2b0bf7f1670c.png)|
 
 
