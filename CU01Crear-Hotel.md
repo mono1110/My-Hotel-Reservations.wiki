@@ -1,5 +1,5 @@
 ### Crear Hotel
-## Identificación
+## CU01
 
 | Campo| Información|
 | -----| ---- |
