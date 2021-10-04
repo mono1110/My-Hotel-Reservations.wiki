@@ -12,7 +12,8 @@
 | Requerimiento  base  | RQ01|
 | Precondiciones  | Usuario Administrador Autenticado |
 | Postcondiciones | N/A |
-| Mockup| Se llega haciendo click en el botón registrar Hotel. ![Demo (1)](https://user-images.githubusercontent.com/54365595/115477272-32770b80-a209-11eb-8186-ea46ac5a2655.png)|
+| Mockup| Se llega haciendo click en el botón registrar Hotel. ![crearHotel](https://user-images.githubusercontent.com/69616196/135907978-6b840e61-e47f-4414-a44a-2b0bf7f1670c.png)|
+
 
 ## Flujo
 
