@@ -21,9 +21,8 @@
 | -----| ---- |
 | 1. Digita los datos |  |
 | 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
-| | 4. Validar que las fechas sean mayores a hoy|
-| | 5. Persistir la información, y devolver mensaje de éxito |
-| | 6. Mostrar en pantalla el mensaje de éxito |
+| | 4. Persistir la información, y devolver mensaje de éxito |
+| | 5. Mostrar en pantalla el mensaje de éxito |
 
 ## Excepciones
 
