@@ -5,7 +5,7 @@
 | -----| ---- |
 | Autor | Cristian - 02/10/2021 |
 | Nombre | Crear Habitación|
-| Descripción | Un usuario administrador autenticado, podrá crear una habitación , seleccionando el hotel a la cuál pertenece, el número de habitación, la capacidad máxima, el precio, y una imagen de la habitación.|
+| Descripción | Un usuario administrador autenticado, podrá crear una habitación , seleccionando el hotel a la cuál pertenece, el número de habitación, la capacidad máxima, el precio, y una imagen de la habitación. Al guardar se debe mostrar en pantalla el siguiente mensaje: "Creación Exitosa."|
 | Datos entrada| nombre hotel, número de habitación, capacidad máxima, precio, imagen en formato jpg|
 | Datos salida| N/A  |
 | Actor | Usuario Administrador|
