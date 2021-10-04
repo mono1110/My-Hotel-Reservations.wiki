@@ -6,6 +6,5 @@
 | [CU02](CU01Crear-Hotel) | Crear Hotel.  |Alta  |
 | CU03 | Editar Hotel.  |Baja  |
 | CU04 | Eliminar Hotel.  |Baja  |
-
-| Content Cell  | Content Cell  |Content Cell  |
+| [CU05](CU05Crear-Habitación) | Crear Habitación.  |Alta  |
 
