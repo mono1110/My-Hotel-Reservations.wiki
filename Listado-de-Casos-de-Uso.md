@@ -4,3 +4,4 @@
 | ------------- | ------------- | ------------- |
 | [CU01](CU01Almacenardestinoviaje) | Almacenar un destino de viaje.  |Alta  |
 | Content Cell  | Content Cell  |Content Cell  |
+
