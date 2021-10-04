@@ -1,4 +1,4 @@
-### Almacenar un destino de viaje
+### Crear Hotel
 ## Identificación
 
 | Campo| Información|
