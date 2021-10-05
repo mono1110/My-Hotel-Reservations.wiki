@@ -5,14 +5,14 @@
 | -----| ---- |
 | Autor | Cristian - 02/10/2021 |
 | Nombre | Registrar Cliente Externo |
-| Descripción |Un cliente externo, puede registrarse, con un nombre de usuario, correo, y contraseña de mínimo 8 caracteres, asdasd.|
-| Datos entrada| nombre de usuario, contraseña |
+| Descripción |Un cliente externo, puede registrarse, con un nombre de usuario, correo, y contraseña de mínimo 8 caracteres. Al guardar se debe mostrar en pantalla el siguiente mensaje: "Registro Exitoso.".|
+| Datos entrada| nombre de usuario, correo, contraseña |
 | Datos salida| N/A |
-| Actor | Usuario Administrador|
-| Requerimiento  base  | RQ01|
+| Actor | Usuario Externo|
+| Requerimiento  base  | RQ03|
 | Precondiciones  | N/A |
 | Postcondiciones | N/A |
-| Mockup| Se llega haciendo click en la pestaña de administrador. ![image](https://user-images.githubusercontent.com/69616196/135929159-9656d88d-0906-4a78-addb-4c039b0c517b.png)|
+| Mockup| Se llega haciendo click en el botón de "Registrarse". ![image](https://user-images.githubusercontent.com/69616196/136103492-d7b0be23-0abe-47b3-a842-c52685422b93.png)|
 
 
 ## Flujo
@@ -20,8 +20,9 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Digita los datos |  |
-| 2. Hacer click sobre botón "Ingresar"| 3. Validar que los datos no estén vacíos.  |
-| | 4. Enviar la pantalla con las opciones del usuario administrador. |
+| 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos.  |
+| | 4. Validar que sea una contraseña de mínimo 8 caracteres. |
+| | 5. Mostrar un mensaje en pantalla que diga "Registro Exitoso". |
 
 
 ## Excepciones
@@ -30,5 +31,6 @@
 | -----| ---- |
 | 3. Los datos no son vacíos | 3.1. No almaceno  |
 |  | 3.2. Mensaje en pantalla "Datos vacíos"|
-|  | 3.3. Volver a la pantalla de autenticar|
-| 4. Los datos para acceder son incorrectos | 4.1.  Mensaje en pantalla "Verifique los datos de autenticación." |
+|  | 3.3. Volver a la pantalla de crear usuario externo|
+| 4. La contraseña no es de 8 caracteres | 4.1.  Mostrar un mensaje que diga "la contraseña no es de mínimo 8 caracteres" |
+|  | 4.2. Volver a la pantalla de crear usuario externo|
