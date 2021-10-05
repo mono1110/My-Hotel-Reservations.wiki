@@ -10,3 +10,4 @@
 | CU06 | Editar Habitación.  |Baja  |
 | CU07 | Eliminar Habitación.  |Baja  |
 | [CU08](CU08-Registrar-Cliente-Externo) | Registrar Cliente Externo.  |Alta |
+| [CU09](CU09-Autenticar-Cliente-Externo) | Autenticar Cliente Externo.  |Alta |
