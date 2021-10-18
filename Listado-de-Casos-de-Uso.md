@@ -16,3 +16,5 @@
 | [CU12](CU12-Visualizar-Reserva) | Visualizar Reservas.  |Alta |
 | CU13 | Editar Reserva.  |Baja|
 | CU14 | Eliminar Reserva.  |Baja|
+
+![Casos Uso My-Hotel-Reservation-Page-2 drawio](https://user-images.githubusercontent.com/69616196/137819760-b56037cc-efc0-4582-8264-f4c434455cbd.png)
