@@ -14,3 +14,5 @@
 | [CU10](CU10-Visualizar-Habitaciones) | Visualizar Habitaciones.  |Alta |
 | [CU11](CU11-Realizar-Reserva) | Realizar Reserva.  |Alta |
 | [CU12](CU12-Visualizar-Reserva) | Visualizar Reservas.  |Alta |
+| CU13 | Editar Reserva.  |Baja|
+| CU14 | Eliminar Reserva.  |Baja|
