@@ -12,3 +12,4 @@
 | [CU08](CU08-Registrar-Cliente-Externo) | Registrar Cliente Externo.  |Alta |
 | [CU09](CU09-Autenticar-Cliente-Externo) | Autenticar Cliente Externo.  |Alta |
 | [CU10](CU10-Visualizar-Habitaciones) | Visualizar Habitaciones.  |Alta |
+| [CU11](CU11-Realizar-Reserva) | Realizar Reserva.  |Alta |
