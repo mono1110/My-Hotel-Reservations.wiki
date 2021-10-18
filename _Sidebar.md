@@ -1,7 +1,7 @@
 * [Home](Home)
 #### Análisis
 * [Requerimientos](Requerimientos)
-* [Listado casos de uso](Listado-casos-de-uso)
+* [Listado casos de uso](Listado-de-Casos-de-Uso)
 #### Diseño
 * [Modelo de concepto](Modelo_Conceptual)
 * [Diagrama de clases](Diagrama_Clases)
