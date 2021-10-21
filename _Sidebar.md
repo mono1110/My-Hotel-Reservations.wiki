@@ -5,13 +5,13 @@
 #### Diseño
 * [Modelo de concepto](Modelo_Conceptual)
 * [Diagrama de clases](Diagrama_Clases)
-* [Plan de pruebas]
-* [Modelo persistencia](Modelo_persistencia)
-* [Mapa de navegación](Mapa_navegacion)
+* Plan de pruebas
+* Modelo persistencia
+* Mapa de navegación
 #### Construcción
-* [Url Entrega](Url)
-* [Resultado de ejecución de pruebas](Pruebas)
-* [Url Ajustes Pruebas](Ajustes)
+* Url Entrega
+* Resultado de ejecución de pruebas
+* Url Ajustes Pruebas
 #### Implementación 
-* [Url producción](Url_produccion)
-* [Acta de Entrega](Acta_De_Entrega)
+* Url producción
+* Acta de Entrega
