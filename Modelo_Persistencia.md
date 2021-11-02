@@ -12,9 +12,24 @@ La aplicación, tendrá una base de datos de tipo SQLite, y tendrá las siguient
 
 |Hotel|
 |-------------------|
-|nombreUsuario|
-|correo|
-|contraseña|
-|esAdmin|
+|nombre|
+|direccion|
+|telefono|
+|numHabitaciones|
 
+|Habitación|
+|-------------------|
+|nombre|
+|capacidadMáxima|
+|precio|
+|imagen|
 
+|Reserva|
+|-------------------|
+|fechaLlegada|
+|fechaSalida|
+|fechaRegistro|
+|nombrePersonaqueReserva|
+|cedula|
+|formaPago|
+|numeroPersonas|
