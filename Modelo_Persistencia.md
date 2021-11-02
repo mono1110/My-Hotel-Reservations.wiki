@@ -9,7 +9,11 @@ La aplicación, tendrá una base de datos de tipo SQLite, y tendrá las siguient
 |correo|
 |contraseña|
 |esAdmin|
-
-
+|Hotel|
+|-------------------|
+|nombreUsuario|
+|correo|
+|contraseña|
+|esAdmin|
 
 
