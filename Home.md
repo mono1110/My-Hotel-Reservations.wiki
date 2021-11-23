@@ -3,7 +3,7 @@ Welcome to the My-Hotel-Reservations wiki!
 **OBJETO:**
 A partir de un pool de hoteles, seleccionar un hotel, una o varias habitaciones y la fecha de reserva, para una o muchas personas, validar la disponibilidad de la habitación, el usuario puede observar los precios que tiene cada habitación. 
 
-La aplicación es de tipo web, con lenguaje de programación Java, una base de datos de tipo sqllite, y se utiliza la metodología en cascada.
+La aplicación es de tipo web, con lenguaje de programación Java, una base de datos de tipo PostgreSQL, y se utiliza la metodología en cascada.
 
 **REQUISITOS:**
 
