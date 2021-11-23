@@ -1,7 +1,7 @@
 
-<img src="https://user-images.githubusercontent.com/69616196/139773434-b114194b-81b6-4608-90b6-608fa4aac63a.png" alt="Your image title" width="250"/>
+<img src="https://user-images.githubusercontent.com/69616196/142964267-6992ee77-816f-4a24-a31d-090c520677e3.png" alt="Your image title" width="250"/>
 
-La aplicación, tiene una base de datos de tipo SQLite, con las siguientes tablas:
+La aplicación, tiene una base de datos de tipo PostgreSQL, con las siguientes tablas:
 
 |Usuario|
 |-------------------|
